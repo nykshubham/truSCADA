@@ -1,0 +1,156 @@
+[
+    {
+        "id": "ALM-1001-1",
+        "assetId": "SOL-001",
+        "assetName": "Solar Field A - Inverter 1",
+        "assetType": "Solar",
+        "severity": "Critical",
+        "category": "Inverter Fault",
+        "timestamp": "2024-10-24T08:30:00Z",
+        "description": "Inverter DC Overvoltage Trip",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1001-2",
+        "assetId": "SOL-001",
+        "assetName": "Solar Field A - Inverter 1",
+        "assetType": "Solar",
+        "severity": "Critical",
+        "category": "Inverter Fault",
+        "timestamp": "2024-10-24T08:30:15Z",
+        "description": "DC Overvoltage Trip Detected",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1001-3",
+        "assetId": "SOL-001",
+        "assetName": "Solar Field A - Inverter 1",
+        "assetType": "Solar",
+        "severity": "High",
+        "category": "Inverter Fault",
+        "timestamp": "2024-10-24T08:31:00Z",
+        "description": "Inverter DC Voltage too high",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1002-1",
+        "assetId": "WIND-005",
+        "assetName": "Wind Turbine 5",
+        "assetType": "Wind",
+        "severity": "High",
+        "category": "Temperature",
+        "timestamp": "2024-10-24T09:15:00Z",
+        "description": "Gearbox Oil Temperature High",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1002-2",
+        "assetId": "WIND-005",
+        "assetName": "Wind Turbine 5",
+        "assetType": "Wind",
+        "severity": "Medium",
+        "category": "Temperature",
+        "timestamp": "2024-10-24T09:16:30Z",
+        "description": "Oil Temperature Slightly Elevated",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1003-1",
+        "assetId": "BESS-002",
+        "assetName": "Battery Unit 2",
+        "assetType": "BESS",
+        "severity": "Medium",
+        "category": "Electrical",
+        "timestamp": "2024-10-24T10:05:00Z",
+        "description": "Cell Imbalance Warning",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1003-2",
+        "assetId": "BESS-002",
+        "assetName": "Battery Unit 2",
+        "assetType": "BESS",
+        "severity": "Low",
+        "category": "Electrical",
+        "timestamp": "2024-10-24T10:06:10Z",
+        "description": "Cell Voltage Deviation Detected",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1004-1",
+        "assetId": "SOL-002",
+        "assetName": "Solar Field A - Inverter 2",
+        "assetType": "Solar",
+        "severity": "Low",
+        "category": "Communication",
+        "timestamp": "2024-10-24T11:00:00Z",
+        "description": "Communication Latency",
+        "status": "Acknowledged"
+    },
+    {
+        "id": "ALM-1004-2",
+        "assetId": "SOL-002",
+        "assetName": "Solar Field A - Inverter 2",
+        "assetType": "Solar",
+        "severity": "Low",
+        "category": "Communication",
+        "timestamp": "2024-10-24T11:02:00Z",
+        "description": "High Communication Latency",
+        "status": "Acknowledged"
+    },
+    {
+        "id": "ALM-1005",
+        "assetId": "WIND-003",
+        "assetName": "Wind Turbine 3",
+        "assetType": "Wind",
+        "severity": "Critical",
+        "category": "Mechanical",
+        "timestamp": "2024-10-24T11:30:00Z",
+        "description": "Blade Pitch Control Failure",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1006",
+        "assetId": "BESS-001",
+        "assetName": "Battery Unit 1",
+        "assetType": "BESS",
+        "severity": "High",
+        "category": "Thermal",
+        "timestamp": "2024-10-24T11:45:00Z",
+        "description": "Cooling System Fan Failure",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1007",
+        "assetId": "SOL-003",
+        "assetName": "Solar Field B - Panel Array",
+        "assetType": "Solar",
+        "severity": "Medium",
+        "category": "Mechanical",
+        "timestamp": "2024-10-24T12:00:00Z",
+        "description": "Tracker Motor Stall",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1008-1",
+        "assetId": "WIND-001",
+        "assetName": "Wind Turbine 1",
+        "assetType": "Wind",
+        "severity": "Low",
+        "category": "Sensor",
+        "timestamp": "2024-10-24T12:30:00Z",
+        "description": "Anemometer calibration required",
+        "status": "Active"
+    },
+    {
+        "id": "ALM-1008-2",
+        "assetId": "WIND-001",
+        "assetName": "Wind Turbine 1",
+        "assetType": "Wind",
+        "severity": "Low",
+        "category": "Sensor",
+        "timestamp": "2024-10-24T12:31:15Z",
+        "description": "Anemometer out of calibration",
+        "status": "Active"
+    }
+]
