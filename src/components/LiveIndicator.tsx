@@ -23,6 +23,7 @@ const LiveIndicator: React.FC<LiveIndicatorProps> = ({ isActive }) => {
                             d="M0 10 L5 10 L8 5 L12 15 L15 10 L25 10 L28 2 L32 18 L35 10 L50 10"
                             fill="none"
                             stroke="#22c55e"
+<<<<<<< HEAD
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
@@ -31,6 +32,16 @@ const LiveIndicator: React.FC<LiveIndicatorProps> = ({ isActive }) => {
                                 strokeDasharray: '50',
                                 strokeDashoffset: '100',
                                 animation: 'dash 1.5s linear infinite'
+=======
+                            strokeWidth="1.5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            className="animate-ecg-move"
+                            style={{
+                                strokeDasharray: '50',
+                                strokeDashoffset: '100', // Start hidden
+                                animation: 'dash 2s linear infinite'
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
                             }}
                         >
                         </path>
@@ -43,11 +54,15 @@ const LiveIndicator: React.FC<LiveIndicatorProps> = ({ isActive }) => {
             </div>
             <div className="flex flex-col">
                 <span className="text-xs font-bold text-slate-700">Live SCADA Sim</span>
+<<<<<<< HEAD
                 <span className={`text-[10px] uppercase tracking-wider flex items-center gap-1.5 ${isActive ? 'text-green-600 font-semibold' : 'text-slate-400'}`}>
                     <span className={`relative flex h-2 w-2`}>
                         {isActive && <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>}
                         <span className={`relative inline-flex rounded-full h-2 w-2 ${isActive ? 'bg-green-500' : 'bg-slate-400'}`}></span>
                     </span>
+=======
+                <span className={`text-[10px] uppercase tracking-wider ${isActive ? 'text-green-600 font-semibold' : 'text-slate-400'}`}>
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
                     {isActive ? 'Connected' : 'Paused'}
                 </span>
             </div>
@@ -55,6 +70,7 @@ const LiveIndicator: React.FC<LiveIndicatorProps> = ({ isActive }) => {
         @keyframes dash {
           0% {
             stroke-dashoffset: 50;
+<<<<<<< HEAD
             transform: translateX(-50%);
             opacity: 0;
           }
@@ -63,11 +79,20 @@ const LiveIndicator: React.FC<LiveIndicatorProps> = ({ isActive }) => {
           }
           80% {
              opacity: 1;
+=======
+            transform: translateX(-100%);
+          }
+          50% {
+             stroke-dashoffset: 0;
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
           }
           100% {
             stroke-dashoffset: -50;
             transform: translateX(100%);
+<<<<<<< HEAD
             opacity: 0;
+=======
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
           }
         }
       `}</style>

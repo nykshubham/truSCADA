@@ -1,6 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import type { AlarmGroup, Severity } from '../types';
+<<<<<<< HEAD
 import { ChevronDown, ChevronUp, AlertCircle, AlertTriangle, Info, ExternalLink, TrendingUp, TrendingDown, Minus, BrainCircuit } from 'lucide-react';
+=======
+import { ChevronDown, ChevronUp, AlertCircle, AlertTriangle, Info, ExternalLink } from 'lucide-react';
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 
 interface AlarmGroupItemProps {
     group: AlarmGroup;
@@ -52,6 +56,7 @@ const AlarmGroupItem: React.FC<AlarmGroupItemProps> = ({ group, onCreateTicket }
                                 {group.category}
                             </span>
                         </div>
+<<<<<<< HEAD
 
                         {/* Predictive Insight Badge */}
                         {group.predictiveInsight && (
@@ -71,6 +76,9 @@ const AlarmGroupItem: React.FC<AlarmGroupItemProps> = ({ group, onCreateTicket }
                         )}
 
                         <div className="text-xs text-slate-500 mt-1 flex items-center gap-1">
+=======
+                        <div className="text-xs text-slate-500 mt-0.5 flex items-center gap-1">
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
                             <span>{group.assetName}</span>
                             <span className="text-slate-300">•</span>
                             <span>{group.assetType}</span>

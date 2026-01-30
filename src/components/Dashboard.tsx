@@ -3,16 +3,23 @@ import DashboardLayout from './DashboardLayout';
 import AlarmGroupItem from './AlarmGroupItem';
 import TicketModal from './TicketModal';
 import LiveIndicator from './LiveIndicator';
+<<<<<<< HEAD
 import AnalysisTicker, { type ScanLog } from './AnalysisTicker';
+=======
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 import type { Alarm, AssetType, Severity, AlarmGroup } from '../types';
 import mockAlarms from '../data/mock_alarms.json';
 import { generateAlarm } from '../utils/alarmGenerator';
 import { GroupingEngine } from '../utils/GroupingEngine';
+<<<<<<< HEAD
 import { generateTelemetry } from '../utils/TelemetryGenerator';
 import { PredictiveEngine } from '../utils/PredictiveEngine';
 import { Filter, Search, Zap, Play, Pause, BrainCircuit, X } from 'lucide-react';
 
 const ALERT_SOUND_URL = 'https://www.soundjay.com/buttons/beep-01a.mp3'; // Simple beep sound for demo
+=======
+import { Filter, Search, Zap, Play, Pause } from 'lucide-react';
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 
 const Dashboard: React.FC = () => {
     const [alarms, setAlarms] = useState<Alarm[]>([]);
@@ -25,6 +32,7 @@ const Dashboard: React.FC = () => {
     // Ticket Modal State
     const [isTicketModalOpen, setIsTicketModalOpen] = useState(false);
     const [selectedGroup, setSelectedGroup] = useState<AlarmGroup | null>(null);
+<<<<<<< HEAD
     const [latestHighSeverityInsight, setLatestHighSeverityInsight] = useState<{ insight: any, assetId: string, timestamp: number } | null>(null);
     const [scanLogs, setScanLogs] = useState<ScanLog[]>([]);
 
@@ -41,6 +49,11 @@ const Dashboard: React.FC = () => {
         { id: 'WIND-001', type: 'Wind' },
         { id: 'BESS-001', type: 'BESS' },
     ] as const;
+=======
+
+    // Grouping Engine Ref (to persist state across renders)
+    const engineRef = useRef<GroupingEngine>(new GroupingEngine());
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 
     // Initial Data Load
     useEffect(() => {
@@ -66,6 +79,7 @@ const Dashboard: React.FC = () => {
                 setAlarms(prev => [newAlarm, ...prev].slice(0, 100));
 
                 // 2. Process through Engine
+<<<<<<< HEAD
                 engineRef.current.processAlarm(newAlarm);
 
                 // 3. Generate Telemetry & Predictive Insights
@@ -109,6 +123,12 @@ const Dashboard: React.FC = () => {
 
                 // 4. Update Groups State
                 setGroupedAlarms([...engineRef.current.getGroups()]); // Force refresh
+=======
+                const updatedGroups = engineRef.current.processAlarm(newAlarm);
+
+                // 3. Update Groups State
+                setGroupedAlarms(updatedGroups);
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 
             }, 3500); // Generate alarm every 3.5 seconds
         }
@@ -139,7 +159,10 @@ const Dashboard: React.FC = () => {
         critical: groupedAlarms.filter(g => g.severity === 'Critical').length,
         high: groupedAlarms.filter(g => g.severity === 'High').length,
         rawCount: alarms.length,
+<<<<<<< HEAD
         predictiveCount: groupedAlarms.filter(g => g.predictiveInsight).length
+=======
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
     };
 
     const handleCreateTicket = (group: AlarmGroup) => {
@@ -162,6 +185,7 @@ const Dashboard: React.FC = () => {
                 </button>
             </div>
 
+<<<<<<< HEAD
             {/* AI Predictive Warnings & Analysis Panel */}
             <div className="mb-6 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
                 <h2 className="mb-4 text-lg font-medium text-blue-600">AI Predictive Warnings</h2>
@@ -206,6 +230,8 @@ const Dashboard: React.FC = () => {
                 </div>
             </div>
 
+=======
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
             <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                 {/* KPI: Noise Reduction */}
                 <div className="rounded-xl border border-indigo-100 bg-white p-6 shadow-sm relative overflow-hidden">
@@ -317,7 +343,11 @@ const Dashboard: React.FC = () => {
                 onClose={() => setIsTicketModalOpen(false)}
                 group={selectedGroup}
             />
+<<<<<<< HEAD
         </DashboardLayout >
+=======
+        </DashboardLayout>
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
     );
 };
 

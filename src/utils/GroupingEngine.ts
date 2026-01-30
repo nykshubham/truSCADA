@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import type { Alarm, AlarmGroup, Severity, PredictiveInsight } from '../types';
+=======
+import type { Alarm, AlarmGroup, Severity } from '../types';
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 
 export class GroupingEngine {
     private groups: AlarmGroup[];
@@ -87,6 +91,7 @@ export class GroupingEngine {
     public getGroups(): AlarmGroup[] {
         return this.groups;
     }
+<<<<<<< HEAD
 
     public attachInsight(insight: PredictiveInsight, assetId: string): void {
         // Find group for this asset (prioritize existing High/Critical, or just the most recent)
@@ -105,4 +110,6 @@ export class GroupingEngine {
             }
         }
     }
+=======
+>>>>>>> e76f46705d31e8b15a824d8d50f51a927fd2f7ee
 }
